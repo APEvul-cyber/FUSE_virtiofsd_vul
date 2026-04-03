@@ -115,3 +115,7 @@ fn do_access(&self, ctx: &Context, inode: Inode, mask: u32) -> io::Result<()> {
 ```
 
 This ensures that namespace-remapped `uid=0` is treated as the unprivileged user it actually is, consistent with the fix approach taken for CVE-2022-0358.
+
+---
+
+**Full PoC and scripts**: [GitHub Repository](https://github.com/APEvul-cyber/FUSE_virtiofsd_vul/tree/main/FUSE_IN_HEADER_uid_response)

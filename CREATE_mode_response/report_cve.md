@@ -88,3 +88,7 @@ fn do_create(
 ```
 
 A more granular approach would check the caller's UID from the FUSE request context and only strip the bits for non-root callers.
+
+---
+
+**Full PoC and scripts**: [GitHub Repository](https://github.com/APEvul-cyber/FUSE_virtiofsd_vul/tree/main/CREATE_mode_response)

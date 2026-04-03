@@ -84,3 +84,7 @@ fn do_access(&self, ctx: &Context, inode: Inode, mask: u32) -> io::Result<()> {
 ```
 
 This is consistent with the approach taken for CVE-2022-0358 and ensures namespace-remapped `uid=0` does not inherit host-root privileges.
+
+---
+
+**Full PoC and scripts**: [GitHub Repository](https://github.com/APEvul-cyber/FUSE_virtiofsd_vul/tree/main/FUSE_IN_HEADER_uid_response)

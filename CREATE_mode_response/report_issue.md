@@ -59,3 +59,7 @@ self.open_relative_to(
     safe_mode.into(),
 )?
 ```
+
+---
+
+**Full PoC and scripts**: [GitHub Repository](https://github.com/APEvul-cyber/FUSE_virtiofsd_vul/tree/main/CREATE_mode_response)
